@@ -1,0 +1,31 @@
+* MC14521B 24-stage divider, DIP order. Nominal timebase by default.
+* FOSC in Hz. EDGE=1 counts falling IN2 edges (drive IN2 externally).
+* Inverting OUT2 stage is an estimate. No crystal startup guarantee.
+.subckt MC14521B q24 reset vs2 out2 vd2 in2 out1 vss in1 q18 q19 q20 q21 q22 q23 vdd params: FOSC=5242880 EDGE=0
+Bout1 out1 vss V=v(vdd,vss)*(v(in1,vss)>0.5*v(vdd,vss))
+Binv drive vs2 V=v(vd2,vs2)*(0.5-0.5*tanh(8*(v(in2,vs2)-0.5*v(vd2,vs2))))
+Rdrive drive out2 120
+Rinput in2 vs2 10G
+Breset clr vss V=(v(reset,vss)>0.5*v(vdd,vss) || v(vdd,vss)<2)
+* Phase in seconds since reset. Finite reset time constant = 10 ns.
+Cphase phase vss 1n
+Rphase phase vss 1e16
+Bphase phase vss I=(v(clr,vss)>0.5 || time<=0) ? v(phase,vss)/10 : -1n
+* Master and slave retain integer edge count. Disabled in fast mode.
+Cm m vss 100p
+Cs s vss 100p
+Rm m vss 1e18
+Rs s vss 1e18
+Bm m vss I=(EDGE>0 && time>0 && v(in2,vs2)>0.5*v(vd2,vs2)) ? (v(m,vss)-floor(v(s,vss)+0.5)-1)/10 : 0
+Bs s vss I=(v(clr,vss)>0.5 || time<=0) ? v(s,vss)/10 : ((EDGE>0 && v(in2,vs2)<0.5*v(vd2,vs2)) ? (v(s,vss)-v(m,vss))/10 : 0)
+Bcount ticks vss V=(EDGE>0) ? floor(v(s,vss)+0.5) : max(0,floor(v(phase,vss)*FOSC))
+Bq18 q18 vss V=v(vdd,vss)*(v(clr,vss)<0.5)*(floor(v(ticks,vss)/131072)-2*floor(v(ticks,vss)/262144))
+Bq19 q19 vss V=v(vdd,vss)*(v(clr,vss)<0.5)*(floor(v(ticks,vss)/262144)-2*floor(v(ticks,vss)/524288))
+Bq20 raw20 vss V=v(vdd,vss)*(v(clr,vss)<0.5)*(floor(v(ticks,vss)/524288)-2*floor(v(ticks,vss)/1048576))
+Bq21 q21 vss V=v(vdd,vss)*(v(clr,vss)<0.5)*(floor(v(ticks,vss)/1048576)-2*floor(v(ticks,vss)/2097152))
+Bq22 q22 vss V=v(vdd,vss)*(v(clr,vss)<0.5)*(floor(v(ticks,vss)/2097152)-2*floor(v(ticks,vss)/4194304))
+Bq23 q23 vss V=v(vdd,vss)*(v(clr,vss)<0.5)*(floor(v(ticks,vss)/4194304)-2*floor(v(ticks,vss)/8388608))
+Bq24 q24 vss V=v(vdd,vss)*(v(clr,vss)<0.5)*(floor(v(ticks,vss)/8388608)-2*floor(v(ticks,vss)/16777216))
+Rq20 raw20 q20 50
+Cq20 q20 vss 400p
+.ends MC14521B

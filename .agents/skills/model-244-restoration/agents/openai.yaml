@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model 244 Restoration"
+  short_description: "Trace and rebuild Ten-Tec Model 244 circuits in KiCad"
+  default_prompt: "Use $model-244-restoration to compare the Model 244 KiCad schematic with the Ten-Tec manual and report wiring discrepancies."

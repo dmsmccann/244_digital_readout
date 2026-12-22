@@ -1,0 +1,13 @@
+* Ganged S1. POS 0 off, 1 low, 2 mid, 3 high, 4 counter.
+.subckt S244_AB pAC pA0 pA1 pA2 pA3 pA4 pBC pB0 pB1 pB2 pB3 pB4 params: POS=4
+RA0 pAC pA0 {POS==0 ? 0.05 : 1e12}
+RA1 pAC pA1 {POS==1 ? 0.05 : 1e12}
+RA2 pAC pA2 {POS==2 ? 0.05 : 1e12}
+RA3 pAC pA3 {POS==3 ? 0.05 : 1e12}
+RA4 pAC pA4 {POS==4 ? 0.05 : 1e12}
+RB0 pBC pB0 {POS==0 ? 0.05 : 1e12}
+RB1 pBC pB1 {POS==1 ? 0.05 : 1e12}
+RB2 pBC pB2 {POS==2 ? 0.05 : 1e12}
+RB3 pBC pB3 {POS==3 ? 0.05 : 1e12}
+RB4 pBC pB4 {POS==4 ? 0.05 : 1e12}
+.ends

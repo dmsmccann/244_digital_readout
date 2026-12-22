@@ -1,0 +1,43 @@
+* 80314 decade counter. Native replacement for dig000.lib 7490A.
+* Port order follows the library, then explicit supply pins 5 and 10.
+* Falling-edge /2 and /5 sections. Connect QA to CKB for BCD.
+* Clock bias from the 80314 RF study, TI SDLS940A p.4.
+* Estimated junction parameters. Study fixtures can load the core separately.
+.model tin npn(is=1e-15 bf=40 br=0.05)
+.model tj d(is=1e-15)
+.subckt ttlpin input vcc params: req=2500
+Rbase vcc base {req}
+Qin collector base input tin
+D1 collector mid tj
+D2 mid 0 tj
+Dclamp 0 input tj
+.ends ttlpin
+.subckt SN7490A r01 r02 r91 r92 cka ckb qa qb qc qd vcc gnd
+Xclock cka vcc ttlpin
+Xcounter r01 r02 r91 r92 cka ckb qa qb qc qd vcc gnd SN7490A_CORE
+.ends SN7490A
+
+.subckt SN7490A_CORE r01 r02 r91 r92 cka ckb qa qb qc qd vcc gnd
+Basync mode gnd V=(v(vcc,gnd)<2) ? 1 : ((min(v(r91,gnd),v(r92,gnd))>1.4) ? 2 : (min(v(r01,gnd),v(r02,gnd))>1.4))
+Xa cka mode a gnd ttldiv14 params: modulus=2
+Xb ckb mode b gnd ttldiv14 params: modulus=5
+Bqa ao gnd V=(v(a,gnd)>0.5) ? 0.8*v(vcc,gnd) : 0
+Rqa ao qa 25
+Bqb qb gnd V=0.8*v(vcc,gnd)*(v(b,gnd)==1 || v(b,gnd)==3)
+Bqc qc gnd V=0.8*v(vcc,gnd)*(v(b,gnd)==2 || v(b,gnd)==3)
+* Sink low, release high to R14-6. Weak internal bias for standalone use.
+Bqd qd gnd I=(v(b,gnd)<3.5) ? v(qd,gnd)/15 : min(0,(v(qd,gnd)-0.8*v(vcc,gnd))/1000)
+Rleak qd gnd 100Meg
+.ends SN7490A_CORE
+
+.subckt ttldiv14 clk mode val g params: modulus=2
+* Non-overlapping track/hold. Reset overrides both stages.
+Bnext nxt g V=(v(val,g)>=modulus-1) ? 0 : v(val,g)+1
+Bm m g I=(v(mode,g)>0.5) ? (v(m,g)-(modulus-1)*(v(mode,g)>1.5))/10 : (time>0 && v(clk,g)>1.4) ? (v(m,g)-v(nxt,g))/10 : 0
+Bs s g I=(v(mode,g)>0.5) ? (v(s,g)-(modulus-1)*(v(mode,g)>1.5))/10 : ((time>0 && v(clk,g)<1.4) ? (v(s,g)-v(m,g))/10 : 0)
+Cm m g 10p
+Cs s g 10p
+Rm m g 1e15
+Rs s g 1e15
+Bout val g V=min(modulus-1,max(0,floor(v(s,g)+0.5)))
+.ends ttldiv14

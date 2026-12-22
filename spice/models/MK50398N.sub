@@ -1,0 +1,85 @@
+* Mostek MK50398N, 1980 Industrial Products Data Book V-23 to V-28.
+* Physical pins 1..28. PMOS naming: VSS positive, VDD return.
+.subckt MK50398N vss setn sega segb segc segd sege segf segg store pd pc pb pa clear scan vdd d1 d2 d3 d4 d5 d6 load count inhibit carry up params: FSC=2500 BLANK=5u
+* 750p board scan represented by nominal step rate FSC, D6 to D1.
+Vblank blank vdd pulse(0 1 1n 1n 1n {BLANK} {1/FSC})
+Bscan scan vdd V=v(vss,vdd)*(0.3+0.65*v(blank,vdd))
+Rset setn vss 1Meg
+Bset run vdd V=(v(setn,vdd)>0.5*v(vss,vdd) && v(vss,vdd)>2)
+* Advance at start of blank. Start at D6 after initial blank.
+Bnext next vdd V=(time<0.5/FSC || v(idx,vdd)>=5) ? 0 : v(idx,vdd)+1
+Bsm sm vdd I=(v(blank,vdd)<0.5) ? (v(sm,vdd)-v(next,vdd))/100 : 0
+Bss ss vdd I=(v(run,vdd)<0.5 || time<=0) ? v(ss,vdd)/100 : ((v(blank,vdd)>0.5) ? (v(ss,vdd)-v(sm,vdd))/100 : 0)
+Csm sm vdd 10p
+Css ss vdd 10p
+Rsm sm vdd 1e15
+Rss ss vdd 1e15
+Bidx idx vdd V=max(0,min(5,floor(v(ss,vdd)+0.5)))
+* LOAD sampled at end of blank, retained through the strobe.
+Bload ld vdd I=(v(blank,vdd)>0.5 || time<=0) ? (v(ld,vdd)-(v(load,vdd)>0.5*v(vss,vdd)))/10 : 0
+Cld ld vdd 10p
+Rld ld vdd 1e15
+Bena en vdd V=v(run,vdd)*(v(blank,vdd)<0.5)
+Rpa pa vdd 100k
+Rpb pb vdd 100k
+Rpc pc vdd 100k
+Rpd pd vdd 100k
+Bbcd bcd vdd V=min(9,(v(pa,vdd)>0.5*v(vss,vdd))+2*(v(pb,vdd)>0.5*v(vss,vdd))+4*(v(pc,vdd)>0.5*v(vss,vdd))+8*(v(pd,vdd)>0.5*v(vss,vdd)))
+Bdir dir vdd V=(v(up,vdd)>0.5*v(vss,vdd)) ? 1 : -1
+Bclk clk vdd V=(v(count,vdd)>0.5*v(vss,vdd))
+Ballow go vdd V=(v(inhibit,vdd)<0.5*v(vss,vdd) && v(ld,vdd)<0.5 && v(clear,vdd)<0.5*v(vss,vdd))
+Bst1 d1 vdd V=v(vss,vdd)*v(en,vdd)*(v(idx,vdd)==5)
+Xdec1 clk go cy1 dir clear store ld d1 bcd disp1 vss vdd mkdec14
+Bst2 d2 vdd V=v(vss,vdd)*v(en,vdd)*(v(idx,vdd)==4)
+Xdec2 clk cy1 cy2 dir clear store ld d2 bcd disp2 vss vdd mkdec14
+Bst3 d3 vdd V=v(vss,vdd)*v(en,vdd)*(v(idx,vdd)==3)
+Xdec3 clk cy2 cy3 dir clear store ld d3 bcd disp3 vss vdd mkdec14
+Bst4 d4 vdd V=v(vss,vdd)*v(en,vdd)*(v(idx,vdd)==2)
+Xdec4 clk cy3 cy4 dir clear store ld d4 bcd disp4 vss vdd mkdec14
+Bst5 d5 vdd V=v(vss,vdd)*v(en,vdd)*(v(idx,vdd)==1)
+Xdec5 clk cy4 cy5 dir clear store ld d5 bcd disp5 vss vdd mkdec14
+Bst6 d6 vdd V=v(vss,vdd)*v(en,vdd)*(v(idx,vdd)==0)
+Xdec6 clk cy5 cy6 dir clear store ld d6 bcd disp6 vss vdd mkdec14
+Bcarry carry vdd V=v(vss,vdd)*v(cy6,vdd)*v(clk,vdd)*v(go,vdd)
+Bnum num vdd V=v(disp1,vdd)*(v(idx,vdd)==5)+v(disp2,vdd)*(v(idx,vdd)==4)+v(disp3,vdd)*(v(idx,vdd)==3)+v(disp4,vdd)*(v(idx,vdd)==2)+v(disp5,vdd)*(v(idx,vdd)==1)+v(disp6,vdd)*(v(idx,vdd)==0)
+* Source-only segment drivers with weak off-state returns.
+Ba sega vdd I=(v(en,vdd)>0.5 && v(num,vdd)!=1 && v(num,vdd)!=4) ? min(0,v(sega,vss)/300) : 0
+Ra sega vdd 10Meg
+Bb segb vdd I=(v(en,vdd)>0.5 && v(num,vdd)!=5 && v(num,vdd)!=6) ? min(0,v(segb,vss)/300) : 0
+Rb segb vdd 10Meg
+Bc segc vdd I=(v(en,vdd)>0.5 && v(num,vdd)!=2) ? min(0,v(segc,vss)/300) : 0
+Rc segc vdd 10Meg
+Bd segd vdd I=(v(en,vdd)>0.5 && v(num,vdd)!=1 && v(num,vdd)!=4 && v(num,vdd)!=7) ? min(0,v(segd,vss)/300) : 0
+Rd segd vdd 10Meg
+Be sege vdd I=(v(en,vdd)>0.5 && v(num,vdd)!=1 && v(num,vdd)!=3 && v(num,vdd)!=4 && v(num,vdd)!=5 && v(num,vdd)!=7 && v(num,vdd)!=9) ? min(0,v(sege,vss)/300) : 0
+Re sege vdd 10Meg
+Bf segf vdd I=(v(en,vdd)>0.5 && v(num,vdd)!=1 && v(num,vdd)!=2 && v(num,vdd)!=3 && v(num,vdd)!=7) ? min(0,v(segf,vss)/300) : 0
+Rf segf vdd 10Meg
+Bg segg vdd I=(v(en,vdd)>0.5 && v(num,vdd)!=0 && v(num,vdd)!=1 && v(num,vdd)!=7) ? min(0,v(segg,vss)/300) : 0
+Rg segg vdd 10Meg
+.ends MK50398N
+
+* One synchronous BCD decade, one volt per internal count.
+.subckt mkdec14 clk cin cout dir clear store ld strobe bcd display p g
+Bvalue val g V=min(9,max(0,floor(v(s,g)+0.5)))
+Bsum sum g V=v(val,g)+v(dir,g)*v(cin,g)
+Bnext next g V=(v(sum,g)>9) ? 0 : ((v(sum,g)<0) ? 9 : v(sum,g))
+* Track the proposed count and ripple carry during the LOW phase.
+Bm m g I=(v(clear,g)>0.5*v(p,g)) ? v(m,g)/10 : ((v(clk,g)<0.5 || time<=0 || v(ld,g)>0.5) ? (v(m,g)-((v(ld,g)>0.5) ? v(val,g) : v(next,g)))/10 : 0)
+Bc c g I=(v(clk,g)<0.5 || time<=0) ? (v(c,g)-(v(sum,g)>9 || v(sum,g)<0))/10 : 0
+Bcout cout g V=(v(c,g)>0.5)
+* Each selected digit tracks BCD until its strobe falls.
+Bs s g I=(v(clear,g)>0.5*v(p,g) || time<=0 || v(p,g)<2) ? v(s,g)/10 :
++ ((v(ld,g)>0.5 && v(strobe,g)>0.5*v(p,g)) ? (v(s,g)-v(bcd,g))/10 :
++ ((v(clk,g)>0.5 && v(ld,g)<0.5 && v(clear,g)<0.5*v(p,g)) ? (v(s,g)-v(m,g))/10 : 0))
+Bh h g I=(v(store,g)<0.5*v(p,g) || time<=0) ? (v(h,g)-v(val,g))/10 : 0
+Bout display g V=min(9,max(0,floor(v(h,g)+0.5)))
+Cm m g 10p
+Cc c g 10p
+Cs s g 10p
+Ch h g 10p
+Rm m g 1e15
+Rc c g 1e15
+Rs s g 1e15
+Rh h g 1e15
+.ends mkdec14

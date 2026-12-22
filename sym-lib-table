@@ -1,0 +1,7 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "Logic_80314")(type "KiCad")(uri "${KIPRJMOD}/Logic_80314.kicad_sym")(options "")(descr "Ten-Tec 244 logic board, factory pin placement"))
+ (lib (name "Mode_80316")(type "KiCad")(uri "${KIPRJMOD}/Mode_80316.kicad_sym")(options "")(descr "Ten-Tec 244 mode switch"))
+ (lib (name "Display_80315")(type "KiCad")(uri "${KIPRJMOD}/Display_80315.kicad_sym")(options "")(descr "Ten-Tec 244 display board"))
+ (lib (name "Chassis_244")(type "KiCad")(uri "${KIPRJMOD}/Chassis_244.kicad_sym")(options "")(descr "Ten-Tec 244 chassis switch and octal plug"))
+)

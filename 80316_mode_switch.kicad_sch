@@ -1,0 +1,2821 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b19547bc-a897-4717-ad25-6cac3674f828")
+	(paper "A4")
+	(title_block
+		(title "80316   Mode Switch")
+		(date "1977-02-01")
+		(company "Ten-Tec   /   Model 244 Digital Readout")
+		(comment 1 "Independent redraw   |   Owner's Manual 74066, p. 5")
+	)
+	(lib_symbols
+		(symbol "Device:D_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -1.27 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "D_Small"
+				(at -3.81 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Small_0_1"
+				(polyline
+					(pts
+						(xy -0.762 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -1.016) (xy -0.762 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Small_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.778)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.778)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mode_80316:Mode_S1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "S16-"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+					)
+				)
+			)
+			(property "Value" "Mode_S1"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.4 1.4)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Mode_S1_1_1"
+				(circle
+					(center -20.32 0)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -17.145 0.889) (xy -19.304 0) (xy -17.145 -0.889)
+					)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -15.24 15.24)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 0) (xy -19.304 0)
+					)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 20.32)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 15.24 15.24)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 20.32 0)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -20.32 0 270)
+					(length 0)
+					(name "OFF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 15.24 270)
+					(length 0)
+					(name "1.8-2.0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 20.32 270)
+					(length 0)
+					(name "3.5-7.5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 270)
+					(length 0)
+					(name "14.0-30.0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 0 270)
+					(length 0)
+					(name "COUNTER"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "AC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "Mode_S1_2_1"
+				(circle
+					(center -20.32 0)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -17.145 0.889) (xy -19.304 0) (xy -17.145 -0.889)
+					)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -15.24 15.24)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 0) (xy -19.304 0)
+					)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 20.32)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 15.24 15.24)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 20.32 0)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -20.32 0 270)
+					(length 0)
+					(name "OFF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 15.24 270)
+					(length 0)
+					(name "1.8-2.0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 20.32 270)
+					(length 0)
+					(name "3.5-7.5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 270)
+					(length 0)
+					(name "14.0-30.0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 0 270)
+					(length 0)
+					(name "COUNTER"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "BC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mode_80316:Terminal"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J16-"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+					)
+				)
+			)
+			(property "Value" "Terminal"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.4 1.4)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Terminal_1_1"
+				(circle
+					(center 0 0)
+					(radius 1.016)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 26.67 29.21)
+		(end 269.24 151.13)
+		(stroke
+			(width 0.35)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "99d77757-a5d3-4a00-bf01-df12171a783e")
+	)
+	(text "3.5-7.5"
+		(exclude_from_sim no)
+		(at 100.33 86.36 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "0d888e2a-e664-4b2b-aa62-ecada6c58669")
+	)
+	(text "S1A and S1B are shown in OFF. Both rotate together with chassis sections S1C, S1D and S1E."
+		(exclude_from_sim no)
+		(at 26.67 160.02 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "149c9717-d6bb-405c-8c12-7300df801096")
+	)
+	(text "14.0-30.0"
+		(exclude_from_sim no)
+		(at 224.79 91.44 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "2d217b97-f030-43fc-b5fc-eed6bba6aa33")
+	)
+	(text "1.8-2.0"
+		(exclude_from_sim no)
+		(at 177.8 91.44 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "33d87c16-f7af-4a94-8a12-5bce243a40b5")
+	)
+	(text "1.8-2.0"
+		(exclude_from_sim no)
+		(at 68.58 91.44 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "64fcfddd-48c5-46a8-8b51-ee01fc1e28e8")
+	)
+	(text "COUNTER"
+		(exclude_from_sim no)
+		(at 121.92 106.68 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "68bc1005-891c-4cd7-afc2-015b54ed171e")
+	)
+	(text "Terminal B is a tie point for the external S1C circuit. It has no connection to the six diodes on this board."
+		(exclude_from_sim no)
+		(at 26.67 172.72 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "8fdfe855-fc20-4dad-96cd-86ca4549cf0a")
+	)
+	(text "ALL DIODES   1N4154"
+		(exclude_from_sim no)
+		(at 147.32 121.92 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+			)
+		)
+		(uuid "9613c70e-e573-4b98-91dd-f3bdb5915806")
+	)
+	(text "S1A wiring inferred from the presets on p. 4. The 1.8 and 14 MHz contacts share the same diode pair."
+		(exclude_from_sim no)
+		(at 26.67 166.37 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left)
+		)
+		(uuid "98f3544f-1019-42c6-b290-47604c2f32bf")
+	)
+	(text "COUNTER"
+		(exclude_from_sim no)
+		(at 231.14 106.68 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "a48e6b63-ee07-4c44-84d4-ca5b4ddd0f84")
+	)
+	(text "3.5-7.5"
+		(exclude_from_sim no)
+		(at 209.55 86.36 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "a61fad4a-1563-41a6-a285-8a5aa8c7c337")
+	)
+	(text "OFF"
+		(exclude_from_sim no)
+		(at 64.77 106.68 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "a981afb8-fc28-4add-8e13-741d730d233d")
+	)
+	(text "14.0-30.0"
+		(exclude_from_sim no)
+		(at 115.57 91.44 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "b11faa59-c2d9-4164-9819-a9849739eaf0")
+	)
+	(text "OFF"
+		(exclude_from_sim no)
+		(at 173.99 106.68 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+		)
+		(uuid "caf588c4-3749-40d0-be0d-e9d1379fd54c")
+	)
+	(text "80316   MODE SW"
+		(exclude_from_sim no)
+		(at 147.32 142.24 0)
+		(effects
+			(font
+				(size 2.8 2.8)
+			)
+		)
+		(uuid "d4dce53f-7722-488c-9e5a-210b00078537")
+	)
+	(text "TEN-TEC    /    MODEL 244                                    VIEWED FROM PATTERN SIDE"
+		(exclude_from_sim no)
+		(at 26.67 22.86 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "fb13edba-5535-4f27-90f0-8112f07a30c1")
+	)
+	(junction
+		(at 185.42 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "379ea70c-6207-4ea3-9db5-8f885b239c63")
+	)
+	(junction
+		(at 215.9 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4bb64af8-0ea0-4f87-91ec-456df91d1dbc")
+	)
+	(junction
+		(at 91.44 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8639d102-0083-46a0-837a-82aa7f041958")
+	)
+	(junction
+		(at 104.14 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4512144-a8b3-4ceb-b744-da5108114248")
+	)
+	(junction
+		(at 91.44 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b8ea06fe-f3f6-4a2c-8433-145f6a6dcec8")
+	)
+	(junction
+		(at 215.9 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca1217a2-7242-47ef-bd46-9e7c50ac2c69")
+	)
+	(junction
+		(at 172.72 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dfbef491-871c-4034-b469-eb9d7d9d55fc")
+	)
+	(no_connect
+		(at 180.34 106.68)
+		(uuid "1d585273-f417-4168-9bce-4cd18798ec44")
+	)
+	(no_connect
+		(at 106.68 91.44)
+		(uuid "65987412-65d3-4931-b606-db6f373c86a7")
+	)
+	(no_connect
+		(at 220.98 106.68)
+		(uuid "9617e379-e897-4c9a-9619-9265123bb7e4")
+	)
+	(no_connect
+		(at 111.76 106.68)
+		(uuid "b15726db-4f7e-4236-835a-3f3df9e51063")
+	)
+	(no_connect
+		(at 71.12 106.68)
+		(uuid "ecc3a1d0-b314-427e-a36c-0a79889c09c3")
+	)
+	(wire
+		(pts
+			(xy 215.9 58.42) (xy 215.9 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08c0a0cc-2040-4d68-abcf-2b830c133da5")
+	)
+	(wire
+		(pts
+			(xy 91.44 63.5) (xy 91.44 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "093bb38b-beb1-4083-9f94-52a9d0decbb8")
+	)
+	(wire
+		(pts
+			(xy 40.64 40.64) (xy 34.29 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0eb01a41-59e4-495e-8751-deffdfe5ac82")
+	)
+	(wire
+		(pts
+			(xy 40.64 104.14) (xy 34.29 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "143c2210-69ac-427a-a3a9-a0f3c823961d")
+	)
+	(wire
+		(pts
+			(xy 185.42 63.5) (xy 185.42 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1726ad04-03f9-4d59-970d-33fe2b3afa84")
+	)
+	(wire
+		(pts
+			(xy 104.14 72.39) (xy 104.14 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19d80103-570c-4d08-9900-e1379bf5d40b")
+	)
+	(wire
+		(pts
+			(xy 215.9 48.26) (xy 254 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aad3f80-7a83-4d9e-bc3a-a9250d6821ce")
+	)
+	(wire
+		(pts
+			(xy 91.44 48.26) (xy 215.9 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bed7c6b-5dae-4646-ba82-0859a55d1aa5")
+	)
+	(wire
+		(pts
+			(xy 185.42 71.12) (xy 185.42 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25f5214d-6bee-43a1-90df-b12b99950324")
+	)
+	(wire
+		(pts
+			(xy 215.9 63.5) (xy 215.9 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ca6fb0f-13bb-4baa-8f85-87d100febdb7")
+	)
+	(wire
+		(pts
+			(xy 91.44 72.39) (xy 91.44 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3685e3e4-9440-4344-80ca-50fefc225eca")
+	)
+	(wire
+		(pts
+			(xy 172.72 78.74) (xy 200.66 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47c24951-e765-4a6b-bdc0-33e826a859e8")
+	)
+	(wire
+		(pts
+			(xy 76.2 58.42) (xy 76.2 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4905bcb1-bbfa-4ae3-915e-6e0e340894d6")
+	)
+	(wire
+		(pts
+			(xy 91.44 72.39) (xy 104.14 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b875f6b-578c-4a93-9cff-54368e5738cf")
+	)
+	(wire
+		(pts
+			(xy 172.72 58.42) (xy 172.72 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5da7846e-f4af-4718-a40c-cfc806d48846")
+	)
+	(wire
+		(pts
+			(xy 76.2 63.5) (xy 76.2 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60412db9-4ab9-481f-a946-1c73f381ca77")
+	)
+	(wire
+		(pts
+			(xy 254 133.35) (xy 260.35 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60a22671-ae22-4b05-a5b3-ce1fcfa7c2eb")
+	)
+	(wire
+		(pts
+			(xy 172.72 40.64) (xy 185.42 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6955db28-1124-4897-a226-7a41a7d2aa9d")
+	)
+	(wire
+		(pts
+			(xy 200.66 133.35) (xy 254 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c6db38e-cd2f-45d0-9de4-f540e552efd2")
+	)
+	(wire
+		(pts
+			(xy 76.2 48.26) (xy 91.44 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75675135-bb93-4eba-aa8e-de40fd6953b5")
+	)
+	(wire
+		(pts
+			(xy 104.14 58.42) (xy 104.14 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "802e694c-5a9c-4d0f-b37d-75e31dd7f6a3")
+	)
+	(wire
+		(pts
+			(xy 40.64 133.35) (xy 34.29 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97c9cf98-6bf6-4c1b-b0ff-a7594612bcd2")
+	)
+	(wire
+		(pts
+			(xy 215.9 71.12) (xy 215.9 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ce7550d-c905-4638-86bb-ee40d50503ae")
+	)
+	(wire
+		(pts
+			(xy 40.64 40.64) (xy 104.14 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1f7a2a2-7b8e-43d7-bd1f-7da35617bd5b")
+	)
+	(wire
+		(pts
+			(xy 91.44 133.35) (xy 40.64 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1ec9792-8614-4a0c-ad49-47a64cd3627d")
+	)
+	(wire
+		(pts
+			(xy 104.14 40.64) (xy 172.72 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4a513dc-e950-4434-92d2-933a41927d45")
+	)
+	(wire
+		(pts
+			(xy 91.44 106.68) (xy 91.44 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4e31a68-a271-4858-8df9-1ac90bac3f69")
+	)
+	(wire
+		(pts
+			(xy 200.66 78.74) (xy 200.66 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be9f19f1-67b0-49f3-8045-5e316419f733")
+	)
+	(wire
+		(pts
+			(xy 172.72 63.5) (xy 172.72 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7cbca77-1f07-4ee6-b456-71eaccb48925")
+	)
+	(wire
+		(pts
+			(xy 185.42 71.12) (xy 215.9 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2719dd4-9511-4a9d-b56e-32f1e72a1d3d")
+	)
+	(wire
+		(pts
+			(xy 200.66 106.68) (xy 200.66 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6232dc0-8d3c-4708-8c7a-28c7f03eb98d")
+	)
+	(wire
+		(pts
+			(xy 91.44 58.42) (xy 91.44 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e26f3715-b678-43ff-a7c8-d90f6adea875")
+	)
+	(wire
+		(pts
+			(xy 254 48.26) (xy 260.35 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4c6daf5-2ab7-48f2-8aea-75c61fdf92db")
+	)
+	(wire
+		(pts
+			(xy 185.42 58.42) (xy 185.42 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa43d76d-43b8-48ab-b748-d16b21a515e2")
+	)
+	(hierarchical_label "B"
+		(shape output)
+		(at 34.29 104.14 180)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify right)
+		)
+		(uuid "59c93427-ded9-41b1-84b5-014a8ffd33af")
+	)
+	(hierarchical_label "D5"
+		(shape input)
+		(at 260.35 133.35 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left)
+		)
+		(uuid "5f8dc217-34e7-424b-beed-0e64a429cfc8")
+	)
+	(hierarchical_label "A"
+		(shape output)
+		(at 34.29 40.64 180)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify right)
+		)
+		(uuid "61b9cab1-ee49-4779-8afb-66408d7a0053")
+	)
+	(hierarchical_label "D"
+		(shape output)
+		(at 260.35 48.26 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left)
+		)
+		(uuid "8e8ee3d8-e613-48e7-b31c-dfc40813e9f9")
+	)
+	(hierarchical_label "D6"
+		(shape input)
+		(at 34.29 133.35 180)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify right)
+		)
+		(uuid "f58071d3-5be3-460f-a676-135976f0f4fd")
+	)
+	(symbol
+		(lib_id "Mode_80316:Terminal")
+		(at 40.64 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18462709-945e-46c4-8205-51ce9cfe4c99")
+		(property "Reference" "J16-2"
+			(at 40.64 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "B"
+			(at 40.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3433c9c5-7211-44b0-9f3c-f42bc64c1c25")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "J16-2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mode_80316:Terminal")
+		(at 40.64 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1f9abfd2-0738-4317-beff-63700d19a04c")
+		(property "Reference" "J16-3"
+			(at 40.64 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "D6"
+			(at 40.64 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa3519c7-3eef-403f-9839-9b952f18ae11")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "J16-3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Small")
+		(at 215.9 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24ca46ac-3fca-466c-83fe-e9b8e33c6a9b")
+		(property "Reference" "D16-6"
+			(at 222.25 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "1N4154"
+			(at 215.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
+			(at 215.9 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 215.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/1N4154.lib"
+			(at 215.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "1N4154"
+			(at 215.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 215.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 215.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b89ba21-4b2b-470d-82fe-e5dc5cb07cf1")
+		)
+		(pin "2"
+			(uuid "33f48df7-5ba9-4c49-9d19-e1791920a7bd")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "D16-6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Small")
+		(at 172.72 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ce6bb27-1cb7-4c47-93cf-15f12081bbb2")
+		(property "Reference" "D16-4"
+			(at 166.37 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "1N4154"
+			(at 172.72 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
+			(at 172.72 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 172.72 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/1N4154.lib"
+			(at 172.72 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "1N4154"
+			(at 172.72 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 172.72 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 172.72 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3c781ba-d0a9-41a8-b4ab-51a14c34c3f3")
+		)
+		(pin "2"
+			(uuid "3a36aba5-f15e-463c-930b-d2eaf9ff19a9")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "D16-4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mode_80316:Terminal")
+		(at 40.64 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47d6ef1b-080e-4399-9ae1-6b536835fd83")
+		(property "Reference" "J16-1"
+			(at 40.64 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "A"
+			(at 40.64 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "843261dd-707d-468b-b3db-04994d1bad61")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "J16-1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mode_80316:Mode_S1")
+		(at 91.44 106.68 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56165cd7-c80f-42cd-aa33-7e602a6aab83")
+		(property "Reference" "S16-1"
+			(at 83.82 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "MODE"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/S244_AB.sub"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "S244_AB"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "AC=1 A0=2 A1=3 A2=4 A3=5 A4=6 BC=7 B0=8 B1=9 B2=10 B3=11 B4=12"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "BC"
+			(uuid "73667192-c123-4874-905f-66c50a650a07")
+		)
+		(pin "B0"
+			(uuid "ba13d3c0-49bc-428a-aed2-8e6e007a6358")
+		)
+		(pin "B1"
+			(uuid "316c7357-1ad4-4473-9635-9f3ec0f2e388")
+		)
+		(pin "B2"
+			(uuid "b015a0ed-2c02-4816-88a8-26a2d633b1b4")
+		)
+		(pin "B3"
+			(uuid "e59b68cd-b1ec-4fee-a15d-5563b9dbf1ce")
+		)
+		(pin "B4"
+			(uuid "0c9d3c6e-6293-4909-8b29-ff2ae42ee635")
+		)
+		(pin "A1"
+			(uuid "4dd38a66-b740-4370-b1fb-05e0a3cfd51a")
+		)
+		(pin "A4"
+			(uuid "3ab3a5e1-8996-47ad-bcb6-fde6b5a72e5b")
+		)
+		(pin "AC"
+			(uuid "cfb7c66c-58db-483e-8ed5-4aa51f410bf3")
+		)
+		(pin "A2"
+			(uuid "0e92afab-6fd6-473a-b459-3a47dd99b5ec")
+		)
+		(pin "A0"
+			(uuid "1914b9a1-50be-408c-896b-aeaf74e0e7a3")
+		)
+		(pin "A3"
+			(uuid "abf7e68c-9156-4dc7-9fac-a24e65e2c507")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "S16-1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Small")
+		(at 76.2 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a28f012-f8d7-481a-b4c9-6bba2e7691a9")
+		(property "Reference" "D16-1"
+			(at 69.85 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "1N4154"
+			(at 76.2 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
+			(at 76.2 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 76.2 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/1N4154.lib"
+			(at 76.2 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "1N4154"
+			(at 76.2 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 76.2 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 76.2 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f43a1125-d0f4-4333-a672-c8ddf2d34bfd")
+		)
+		(pin "2"
+			(uuid "44640845-3fba-4119-a71d-a9c2b86144b9")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "D16-1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mode_80316:Terminal")
+		(at 254 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98359aa5-2ed9-4882-a8af-9f0eed46d332")
+		(property "Reference" "J16-5"
+			(at 254 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "D5"
+			(at 254 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 254 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58f41ed2-fe42-4bd8-a999-e0f62dd2a826")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "J16-5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Small")
+		(at 185.42 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b571b744-28cd-4f6d-a624-584466bcfa11")
+		(property "Reference" "D16-5"
+			(at 191.77 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "1N4154"
+			(at 185.42 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
+			(at 185.42 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 185.42 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/1N4154.lib"
+			(at 185.42 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "1N4154"
+			(at 185.42 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 185.42 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 185.42 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "762810d5-a91a-4644-a7d1-6eb2ce701234")
+		)
+		(pin "2"
+			(uuid "9e1db8e5-695f-4516-8617-dd675fc71827")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "D16-5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mode_80316:Mode_S1")
+		(at 200.66 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be151df7-2759-4348-b81c-724118642559")
+		(property "Reference" "S16-1"
+			(at 193.04 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "MODE"
+			(at 200.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/S244_AB.sub"
+			(at 200.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "S244_AB"
+			(at 200.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 200.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "AC=1 A0=2 A1=3 A2=4 A3=5 A4=6 BC=7 B0=8 B1=9 B2=10 B3=11 B4=12"
+			(at 200.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "AC"
+			(uuid "22378916-b7bb-4d91-8344-8cbe40de8183")
+		)
+		(pin "A0"
+			(uuid "012d323f-ef9c-4a99-8e08-0f5cf5941e10")
+		)
+		(pin "A1"
+			(uuid "56dfe7cd-5135-47f3-ab21-8b63d0e19da1")
+		)
+		(pin "A2"
+			(uuid "2a2a45bb-165c-4847-9eb6-df3d0af3df88")
+		)
+		(pin "A3"
+			(uuid "34f4f8e0-d8b2-4bb3-baea-1ed29d3884cb")
+		)
+		(pin "A4"
+			(uuid "58d922a7-3c9f-4b93-889b-2414f6d2fac7")
+		)
+		(pin "B1"
+			(uuid "61ff9242-3a5c-4fc0-a06c-e30102ee6ba2")
+		)
+		(pin "B4"
+			(uuid "2cb25213-1d7e-4004-80cc-358a67e6aab2")
+		)
+		(pin "B0"
+			(uuid "bbcc3748-7275-4183-ac9e-07239bafa0b4")
+		)
+		(pin "B3"
+			(uuid "54cb3b80-b0c8-4524-a72d-c8d28222d903")
+		)
+		(pin "BC"
+			(uuid "b77c4d6b-f364-4423-9a8c-93e618fbbef0")
+		)
+		(pin "B2"
+			(uuid "54892d25-482e-475f-9c86-22683efd969a")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "S16-1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mode_80316:Terminal")
+		(at 254 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc71a5bd-e1bd-41f5-9675-42aaadfd29ce")
+		(property "Reference" "J16-4"
+			(at 254 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 254 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 254 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68a746d3-e9ae-4523-9876-09c21d10f107")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "J16-4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Small")
+		(at 104.14 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3078ae4-9ef7-49f4-bfc9-1e9f3054d5d3")
+		(property "Reference" "D16-3"
+			(at 110.49 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "1N4154"
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
+			(at 104.14 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/1N4154.lib"
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "1N4154"
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ce6db6b-f7ab-44bf-af48-da9080ef4958")
+		)
+		(pin "2"
+			(uuid "75f5190d-2ead-41fd-8699-2b7ea4d6775f")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "D16-3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Small")
+		(at 91.44 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d97d2b6a-2417-4611-8caf-c58f3fa8736b")
+		(property "Reference" "D16-2"
+			(at 85.09 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Value" "1N4154"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheets/Fairchild_1N4154_DiscretePowerAndSignal_1998.pdf"
+			(at 91.44 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "spice/models/1N4154.lib"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "1N4154"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 91.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbafadac-1d4e-4576-a3b2-79395ecd0e0f")
+		)
+		(pin "2"
+			(uuid "4d011a41-11ac-41e9-94a0-e06ffbf825d6")
+		)
+		(instances
+			(project "244_digital_readout"
+				(path "/dc336861-7cb8-48b0-a6df-48ae89d54ef1/e9561589-c420-4428-8bd1-540ad9b7c77c"
+					(reference "D16-2")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

@@ -1,0 +1,16 @@
+* HP April 1976 pp.51-52 package B. Pins 1 2 3 6 7 8 9 10 11 13 14.
+* Typical forward drop fit at 25 C. Lead resistance assumed, NC isolated.
+.subckt HP5082_7671 a f ca3 nc e d dp c g b ca14
+.model lamp D(Is=1.33759e-17 N=2 Rs=18 Tnom=25)
+R3 ca3 common 10m
+R14 ca14 common 10m
+Rnc nc common 1T
+Da common a lamp
+Db common b lamp
+Dc common c lamp
+Dd common d lamp
+De common e lamp
+Df common f lamp
+Dg common g lamp
+Ddp common dp lamp
+.ends

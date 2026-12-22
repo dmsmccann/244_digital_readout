@@ -1,0 +1,10 @@
+* KiCad-Spice-Library/Models/Diode/zener.lib
+.SUBCKT DI_1N4741A  1 2
+*        Terminals    A   K
+D1 1 2 DF
+DZ 3 1 DR
+VZ 2 3 9.94
+.MODEL DF D ( IS=37.5p RS=0.620 N=1.10
++ CJO=101p VJ=1.00 M=0.330 TT=50.1n )
+.MODEL DR D ( IS=7.49f RS=0.474 N=1.41 )
+.ENDS

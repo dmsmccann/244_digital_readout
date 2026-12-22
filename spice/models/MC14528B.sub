@@ -1,0 +1,26 @@
+* Dual retriggerable monostable. Physical DIP order. MC14528B/D p.4.
+.subckt MC14528B cx1 rx1 rst1 a1 b1 q1 nq1 vss nq2 q2 b2 a2 rst2 rx2 cx2 vdd
+Xone cx1 rx1 rst1 a1 b1 q1 nq1 vss vdd mono14
+Xtwo cx2 rx2 rst2 a2 b2 q2 nq2 vss vdd mono14
+.ends MC14528B
+
+.subckt mono14 cx rx reset a b q nq g p
+* A rising with B high, or B falling with A low. Detect edges separately.
+Ba ai g V=(v(a,g)>0.5*v(p,g))
+Bb bi g V=(v(b,g)>0.5*v(p,g))
+Ra ai da 1k
+Rb bi db 1k
+Ca da g 220p
+Cb db g 220p
+Btr tr g V=(v(reset,g)>0.5*v(p,g)) && ((v(ai,g)>0.5 && v(da,g)<0.5 && v(bi,g)>0.5) || (v(bi,g)<0.5 && v(db,g)>0.5 && v(ai,g)<0.5))
+* Discharge on trigger. Actual board R and C then set the recovery time.
+Sdis rx cx tr g discharge14
+.model discharge14 sw(ron=0.05 roff=1e13 vt=0.5 vh=0.05)
+Bactive active g V=(v(reset,g)>0.5*v(p,g)) && (v(rx,cx)<v(p,g)*(1-pow(max(1,v(p,g)),-0.2)))
+Bq qi g V=v(p,g)*v(active,g)
+Bn nqi g V=v(p,g)*(1-v(active,g))
+Rq qi q 50
+Rn nqi nq 50
+Cq q g 400p
+Cn nq g 400p
+.ends mono14

@@ -1,0 +1,25 @@
+(kicad_symbol_lib(version 20251024)(generator "kicad_symbol_editor")
+(symbol "Mode_S1"(pin_numbers(hide yes))(pin_names(hide yes))(exclude_from_sim no)(in_bom yes)(on_board yes)(property "Reference" "S16-"(at 0 -5.08 0)(effects(font(size 1.4 1.4))))(property "Value" "Mode_S1"(at 0 -7.62 0)(effects(font(size 1.4 1.4))(hide yes)))
+(symbol "Mode_S1_1_1"
+(polyline(pts(xy -1.016 0)(xy -19.304 0))(stroke(width 0.3)(type default))(fill(type none)))(polyline(pts(xy -17.145 0.889)(xy -19.304 0)(xy -17.145 -0.889))(stroke(width 0.3)(type default))(fill(type none)))
+(circle(center 0 0)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 0 0 90)(length 0)(name "COM"(effects(font(size 1.27 1.27))))(number "AC"(effects(font(size 1.27 1.27)))))
+(circle(center -20.32 0)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at -20.32 0 270)(length 0)(name "OFF"(effects(font(size 1.27 1.27))))(number "A0"(effects(font(size 1.27 1.27)))))
+(circle(center -15.24 15.24)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at -15.24 15.24 270)(length 0)(name "1.8-2.0"(effects(font(size 1.27 1.27))))(number "A1"(effects(font(size 1.27 1.27)))))
+(circle(center 0 20.32)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 0 20.32 270)(length 0)(name "3.5-7.5"(effects(font(size 1.27 1.27))))(number "A2"(effects(font(size 1.27 1.27)))))
+(circle(center 15.24 15.24)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 15.24 15.24 270)(length 0)(name "14.0-30.0"(effects(font(size 1.27 1.27))))(number "A3"(effects(font(size 1.27 1.27)))))
+(circle(center 20.32 0)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 20.32 0 270)(length 0)(name "COUNTER"(effects(font(size 1.27 1.27))))(number "A4"(effects(font(size 1.27 1.27))))))
+(symbol "Mode_S1_2_1"
+(polyline(pts(xy -1.016 0)(xy -19.304 0))(stroke(width 0.3)(type default))(fill(type none)))(polyline(pts(xy -17.145 0.889)(xy -19.304 0)(xy -17.145 -0.889))(stroke(width 0.3)(type default))(fill(type none)))
+(circle(center 0 0)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 0 0 90)(length 0)(name "COM"(effects(font(size 1.27 1.27))))(number "BC"(effects(font(size 1.27 1.27)))))
+(circle(center -20.32 0)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at -20.32 0 270)(length 0)(name "OFF"(effects(font(size 1.27 1.27))))(number "B0"(effects(font(size 1.27 1.27)))))
+(circle(center -15.24 15.24)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at -15.24 15.24 270)(length 0)(name "1.8-2.0"(effects(font(size 1.27 1.27))))(number "B1"(effects(font(size 1.27 1.27)))))
+(circle(center 0 20.32)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 0 20.32 270)(length 0)(name "3.5-7.5"(effects(font(size 1.27 1.27))))(number "B2"(effects(font(size 1.27 1.27)))))
+(circle(center 15.24 15.24)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 15.24 15.24 270)(length 0)(name "14.0-30.0"(effects(font(size 1.27 1.27))))(number "B3"(effects(font(size 1.27 1.27)))))
+(circle(center 20.32 0)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 20.32 0 270)(length 0)(name "COUNTER"(effects(font(size 1.27 1.27))))(number "B4"(effects(font(size 1.27 1.27)))))))
+(symbol "1N4154"(pin_numbers(hide yes))(pin_names(hide yes))(exclude_from_sim no)(in_bom yes)(on_board yes)(property "Reference" "D16-"(at 0 -5.08 0)(effects(font(size 1.4 1.4))))(property "Value" "1N4154"(at 0 -7.62 0)(effects(font(size 1.4 1.4))(hide yes)))
+(symbol "1N4154_1_1"
+(polyline(pts(xy -2.032 1.905)(xy 2.032 1.905))(stroke(width 0.3)(type default))(fill(type none)))(polyline(pts(xy -2.032 -1.905)(xy 0 1.905)(xy 2.032 -1.905)(xy -2.032 -1.905))(stroke(width 0.3)(type default))(fill(type none)))(polyline(pts(xy 0 5.08)(xy 0 1.905))(stroke(width 0.3)(type default))(fill(type none)))(polyline(pts(xy 0 -5.08)(xy 0 -1.905))(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 0 5.08 270)(length 0)(name "K"(effects(font(size 1.27 1.27))))(number "1"(effects(font(size 1.27 1.27)))))(pin passive line(at 0 -5.08 90)(length 0)(name "A"(effects(font(size 1.27 1.27))))(number "2"(effects(font(size 1.27 1.27)))))))
+(symbol "Terminal"(pin_numbers(hide yes))(pin_names(hide yes))(exclude_from_sim no)(in_bom yes)(on_board yes)(property "Reference" "J16-"(at 0 -5.08 0)(effects(font(size 1.4 1.4))))(property "Value" "Terminal"(at 0 -7.62 0)(effects(font(size 1.4 1.4))(hide yes)))
+(symbol "Terminal_1_1"
+(circle(center 0 0)(radius 1.016)(stroke(width 0.3)(type default))(fill(type none)))(pin passive line(at 0 0 0)(length 0)(name "~"(effects(font(size 1.27 1.27))))(number "1"(effects(font(size 1.27 1.27)))))))
+)
