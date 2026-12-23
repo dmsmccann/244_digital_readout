@@ -1873,6 +1873,16 @@
 		)
 		(uuid "30c32f01-1733-4ac1-b1f2-714069863efb")
 	)
+	(text ".tran 2n 10u 0 2n"
+		(exclude_from_sim no)
+		(at 33.02 133 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "35d6d471-4625-454c-a6e0-d212bfc7b24c")
+	)
 	(text "NOTE   80315 & 80316 VIEWED FROM PATTERN SIDE"
 		(exclude_from_sim no)
 		(at 146.05 34.29 0)
@@ -2002,16 +2012,6 @@
 			)
 		)
 		(uuid "e1183fcb-6954-45af-ba3c-b2c430e7da24")
-	)
-	(text ".tran 2n 10u 0 2n"
-		(exclude_from_sim no)
-		(at 33.02 133 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "35d6d471-4625-454c-a6e0-d212bfc7b24c")
 	)
 	(text "1N4154"
 		(exclude_from_sim no)
@@ -3582,6 +3582,16 @@
 			(justify left bottom)
 		)
 		(uuid "87ebf1e8-2d11-4ee1-83b5-dfcf6a24228f")
+	)
+	(label "+13"
+		(at 130.81 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce65688a-324a-446c-adba-61fddce9ad09")
 	)
 	(label "RF"
 		(at 134.62 135.89 180)
